@@ -13,3 +13,4 @@ if a != 0 and b != 0 and math.isclose(b**2, a * c):
   print(f"Yes, {a}, {b}, and {c} are in Geometric Progression.")
 else:
   print(f"No, {a}, {b}, and {c} are not in Geometric Progression.")
+
